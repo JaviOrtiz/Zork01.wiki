@@ -1,4 +1,4 @@
-![MAP](http://prntscr.com/a69t8f)#Welcome to the Zork00 wiki!
+(![](http://prnt.sc/a69t8f)#Welcome to the Zork00 wiki!
 
 ##World and Main Character
 You're a prisoner named Jack trying to escape from the cell and get the desired
@@ -38,3 +38,6 @@ You can lose in three ways.
 Die in a fight.
 Die falling into the cliff because u don’t have the rope
 Past the 7 days and be executed
+
+
+(![](http://prnt.sc/a69t8f)
